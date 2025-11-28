@@ -1,0 +1,16 @@
+{
+  "cart.title": "Shopping Cart",
+  "cart.empty": "Your cart is empty",
+  "cart.total": "Total",
+  "cart.items": "{count, plural, =0 {No items} one {1 item} other {# items}}",
+  "product.addToCart": "Add to Cart",
+  "product.remove": "Remove",
+  "product.loading": "Loading products...",
+  "product.error": "Failed to load products",
+  "product.retry": "Retry",
+  "auth.loginRequired": "Please log in to add items to cart",
+  "auth.login": "Log In",
+  "auth.logout": "Log Out",
+  "auth.welcome": "Welcome, {email}!"
+}
+
